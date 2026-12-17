@@ -31,7 +31,7 @@ Set SW9, SW6 and SW4 up and SW5 and SW3 down. The ball is then drawn in the back
 | File | What it is |
 | --- | --- |
 | `Video code.pdf` | The game's top-level module (`finalproj1`): paddles, ball movement, scoring, the lives colors and hard mode. It is a printout, not a source file. |
-| `DE0_VGA.v` | 640 x 480 VGA driver |
+| `DE0_VGA.v` | VGA driver. Author: Parker Dillmann. Modified by Pascal Francis-Mezger to support 640x480 resolution. |
 | `make_box.sv` | Tells the drawing logic whether the current pixel is inside a box; used for both paddles and the ball |
 | `slowclock (3).sv` | Divides the 50 MHz clock to pace the game |
 | `Pin assignments.pdf` | Quartus pin assignments for the DE0: switches, push button, VGA and the 50 MHz clock |
